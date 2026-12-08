@@ -1,6 +1,6 @@
 {
   "name": "@pathly/pulumi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pulumi provider for the Pathly monitoring API (HTTP scenarios, webhooks, maintenance windows, SLA targets)",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
